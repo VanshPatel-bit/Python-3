@@ -1,0 +1,5 @@
+Name : Alice
+Age : 21
+Degree : Bachelors
+Branch : CSE
+University : North Eastern University
